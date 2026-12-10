@@ -3,11 +3,11 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 import org.jlleitschuh.gradle.ktlint.reporter.ReporterType
 
-val mockkVersion = "1.14.11"
+val mockkVersion = "1.14.13"
 val ktlintVersion = "1.8.0"
 val logstashVersion = "9.0"
 val testContainersVersion = "2.0.5"
-val springDocVersion = "3.2.0"
+val springDocVersion = "3.2.1"
 val klageAuthVersion = "0.4.0"
 val ehcacheVersion = "3.10.8"
 
@@ -17,20 +17,20 @@ repositories {
 }
 
 plugins {
-    val kotlinVersion = "2.4.21"
-    id("org.springframework.boot") version "4.1.2"
+    val kotlinVersion = "2.5.0"
+    id("org.springframework.boot") version "4.2.0"
     kotlin("jvm") version kotlinVersion
     kotlin("plugin.spring") version kotlinVersion
     kotlin("plugin.jpa") version kotlinVersion
-    id("org.jlleitschuh.gradle.ktlint") version "14.2.0"
-    id("dev.detekt") version "2.0.0-alpha.6"
+    id("org.jlleitschuh.gradle.ktlint") version "15.0.0"
+    id("dev.detekt") version "2.0.0-alpha.7"
     idea
 }
 
 apply(plugin = "io.spring.dependency-management")
 
 dependencies {
-    implementation("org.jetbrains.kotlin:kotlin-stdlib:2.4.21")
+    implementation("org.jetbrains.kotlin:kotlin-stdlib:2.5.0")
 
     implementation("org.springframework.boot:spring-boot-starter-web")
     implementation("org.springframework.boot:spring-boot-starter-actuator")
