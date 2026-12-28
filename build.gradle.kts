@@ -7,8 +7,8 @@ val mockkVersion = "1.14.13"
 val ktlintVersion = "1.8.0"
 val logstashVersion = "9.0"
 val testContainersVersion = "2.0.5"
-val springDocVersion = "3.3.0"
-val klageAuthVersion = "0.4.0"
+val springDocVersion = "3.3.1"
+val klageAuthVersion = "1.0.5"
 val ehcacheVersion = "3.10.8"
 
 repositories {
